@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hey+there!+I'm+Hariharan+A+%F0%9F%91%8B;Aspiring+Software+Developer+%F0%9F%9A%80;CS+Student+%7C+2nd+Year+%40+SMVEC;Building+Real-World+Projects+%F0%9F%92%BB;Always+Learning%2C+Always+Growing+%F0%9F%8C%B1)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hey+there!+I'm+Hariharan+A+%F0%9F%91%8B;Aspiring+Software+Developer+%F0%9F%9A%80;CS+Student+%7C+3rd+Year+%40+SMVEC;Building+Real-World+Projects+%F0%9F%92%BB;Always+Learning%2C+Always+Growing+%F0%9F%8C%B1)](https://git.io/typing-svg)
 
 </div>
 
@@ -19,7 +19,7 @@ class HariharanA:
         self.location     = "Puducherry, India 🇮🇳"
         self.degree       = "B.E. Computer Science & Engineering"
         self.college      = "Sri Manakula Vinayagar Engineering College"
-        self.year         = "2nd Year (2024–2028) | CGPA: 7.15"
+        self.year         = "3rd Year (2024–2028) | CGPA: 7.15"
         self.stack        = ["C", "Python", "Java", "React",
                              "TypeScript", "SQL", "MySQL",
                              "Supabase", "Tailwind CSS"]
